@@ -1,0 +1,19 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+
+.streamlit/secrets.toml
+
+Dataset/
+Real Life Dataset/
+Real-ESRGAN/
+notebooks/
+label_studio/
+
+*.zip
+*.MOV
+*.mp4
+*.weights
+*.tflite
+pipeline_outputs/

@@ -1,0 +1,7 @@
+streamlit>=1.36
+pillow>=10.0
+numpy>=1.26
+opencv-python-headless>=4.10
+fal-client>=0.5.9
+requests>=2.31
+pandas>=2.2
